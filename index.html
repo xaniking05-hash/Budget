@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Money Tracker App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Money Tracker</h1>
+    <form id="expense-form">
+      <input type="text" id="desc" placeholder="Description" required />
+      <input type="number" id="amount" placeholder="Amount" required />
+      <select id="category" required>
+        <option value="Spending">Spending</option>
+        <option value="Saving">Saving</option>
+        <option value="Giving">Giving</option>
+      </select>
+      <button type="submit">Add Expense</button>
+    </form>
+
+    <div class="budgets">
+      <h2>Budgets</h2>
+      <label>Spending Budget: $<input type="number" id="budget-spending" /></label>
+      <label>Saving Budget: $<input type="number" id="budget-saving" /></label>
+      <label>Giving Budget: $<input type="number" id="budget-giving" /></label>
+      <button onclick="updateBudgets()">Set Budgets</button>
+    </div>
+
+    <div id="summary">
+      <h2>Summary</h2>
+      <ul id="expense-list"></ul>
+      <div id="totals"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
